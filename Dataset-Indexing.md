@@ -17,6 +17,8 @@ Data format
   "metadata_publishing_frequency": "Daily",
   "metadata_datachange_frequency": "Every Hour",
   "metadata_data_notes": "",
-  "metadata_geo_granularity": "Latitude/Longitude"
+  "metadata_program_link": "",
+  "metadata_geo_granularity": "Latitude/Longitude",
+  "fields": {"field1" : { }, "field2" : { }}
 }
 ```
