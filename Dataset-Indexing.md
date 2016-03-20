@@ -40,4 +40,5 @@ Field indexes
   "type":
   "primary":
   "view":
+  "updatedAt":
 }
