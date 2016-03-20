@@ -26,3 +26,18 @@ Data format
   "columns": {"field1" : { }, "field2" : { }}
 }
 ```
+
+Field indexes
+
+{
+  "datasetID":
+  "name": 
+  "key":
+  "objectId":
+  "description":
+  "profile": {
+    min, max, distinct, null, non_null, sum, avg, median, categories/count, stdev }
+  "type":
+  "primary":
+  "view":
+}
