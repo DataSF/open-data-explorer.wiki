@@ -3,7 +3,8 @@ Data format
 ```json
 {
   "objectID": "1234-1234",
-  "recordType": "Published",
+  "record_type": "Published",
+  "data_type": "Table",
   "name": "Dataset",
   "description": "Description",
   "tags": ["tag1","tag2"],
@@ -19,6 +20,6 @@ Data format
   "metadata_data_notes": "",
   "metadata_program_link": "",
   "metadata_geo_granularity": "Latitude/Longitude",
-  "fields": {"field1" : { }, "field2" : { }}
+  "columns": {"field1" : { }, "field2" : { }}
 }
 ```
